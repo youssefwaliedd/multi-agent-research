@@ -1,5 +1,9 @@
 # 🔬 Multi-Agent Research Assistant
 
+**[▶ Live demo](https://multi-agent-research-eight.vercel.app)** &nbsp;·&nbsp; React + Vite frontend on Vercel, FastAPI backend on Render — running free on Groq + Tavily.
+
+> ℹ️ The free backend sleeps after ~15 min idle, so the **first** run after a nap takes ~50s to wake. Subsequent runs are fast.
+
 Five specialized AI agents collaborate — coordinated by a **LangGraph** state machine —
 to turn a research goal into a well-structured, **source-cited** deliverable. Enter a
 goal like *"Compare the leading vector databases for a RAG product"* and watch the agents
